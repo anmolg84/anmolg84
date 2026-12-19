@@ -10,6 +10,6 @@ Always glad to connect with engineers and teams building impactful backend syste
 ## Key Skills :
 
 * Languages and Databases: Java, C++, SQL, PostgreSQL, Oracle
-* Backend and Messaging: Spring (Boot, Integration, WebFlux), REST APIs, Microservices, Event-Driven Architecture, IBM MQ, JMS
+* Backend and Messaging: Spring (Boot, Integration, WebFlux), REST APIs, Microservices, Event-Driven, IBM MQ, JMS
 * Cloud and Platform: GCP (Cloud Run, Dataflow, Cloud Composer, BigQuery), Kubernetes, Docker, OpenShift
 * Testing and Delivery: JUnit, Cucumber (BDD), Gatling, GitHub Actions, AI-Assisted Development (Copilot)
