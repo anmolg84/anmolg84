@@ -1,14 +1,15 @@
 ## About Me :
-I’m a Backend Engineer with over 2.5 years of experience developing scalable, cloud-native applications with a focus on reliability and performance. At Deutsche Bank, I’ve driven key end-to-end initiatives including legacy system modernisation, distributed ETL pipeline design, micro services development, infrastructure automation, and CI/CD implementation using modern cloud platforms and DevOps tools.
+I'm a Backend Engineer who builds reliable, scalable systems and takes ownership of them from design to production and beyond.
 
-With a B.Tech in Computer Science from IET DAVV & a strong foundation in data structures, algorithms, & system design, I’ve solved over 750+ problems across platforms like LeetCode and InterviewBit, continuously sharpening my problem-solving skills.
+Over 3.5+ years at Deutsche Bank, I've grown through building event-driven services, distributed data pipelines and APIs, and owning production systems, modernising legacy platforms, and driving engineering initiatives across teams.
 
-I’m passionate about Backend Architecture, clean code, and building systems that scale. Outside of work, I actively participate in hackathons, pursue certifications, and contribute to developer community that keep me learning and growing. 
+I care about accuracy, clean design, performance, and building systems that remain reliable when things go wrong. I enjoy owning problems end to end, understanding the requirements, making thoughtful design decisions, delivering solutions, and standing behind them in production.
 
-Let’s connect if you’re building impactful distributed systems in the backend or cloud space — or looking for someone who thrives on ownership & delivering robust solutions :)
+Always glad to connect with engineers and teams building impactful backend systems, distributed architectures, and cloud-native solutions. Let's connect :)
 
 ## Key Skills :
 
-* Languages & Frameworks: Java, C++, SQL, Spring Boot, Microservices Architecture
-* Cloud & DevOps: GCP (Dataflow, Composer, GKE, GCS), OpenShift (OCP4), Docker, GitHub Actions, Jenkins
-* Computer Science Fundamentals: Data Structures & Algorithms, System Design, Operating Systems, DBMS
+* Languages and Databases: Java, C++, SQL, PostgreSQL, Oracle
+* Backend and Messaging: Spring (Boot, Integration, WebFlux), REST APIs, Microservices, Event-Driven Architecture, IBM MQ, JMS
+* Cloud and Platform: GCP (Cloud Run, Dataflow, Cloud Composer, BigQuery), Kubernetes, Docker, OpenShift
+* Testing and Delivery: JUnit, Cucumber (BDD), Gatling, GitHub Actions, AI-Assisted Development (Copilot)
